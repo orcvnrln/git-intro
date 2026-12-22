@@ -1,1 +1,1 @@
-Message from main branch
+Resolved: Combined message from main and feature branches
